@@ -38,7 +38,7 @@ I enjoy working on elegant, intuitive mobile apps and have a keen eye for detail
 
 ### 🌟 **Get to Know Me Better**
 
-- [Protfolio](https://ajinkyajape.framer.website/)
+- [Protfolio](https://ajinkyajape.folitox.com/)
 - [LinkedIn](https://www.linkedin.com/in/ajinkya-vh-jape)
   
 ---
